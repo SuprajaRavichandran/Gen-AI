@@ -1,2 +1,2 @@
-# Gen-AI
-Generative AI Hands-on practice
+# 25 days of AI Projects journey
+Day1: 
